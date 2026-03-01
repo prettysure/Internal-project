@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --portal-bg: #0f1419;
+  --portal-card: #1a2332;
+  --portal-border: #2d3a4f;
+  --portal-accent: #3b82f6;
+  --portal-success: #22c55e;
+  --portal-warning: #f59e0b;
+}
+
+body {
+  @apply bg-portal-bg text-slate-100 antialiased;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-portal-border bg-portal-card p-6 shadow-lg;
+  }
+  .btn-primary {
+    @apply rounded-lg bg-portal-accent px-4 py-2.5 font-medium text-white transition hover:opacity-90 focus:outline-none focus:ring-2 focus:ring-portal-accent focus:ring-offset-2 focus:ring-offset-portal-bg;
+  }
+  .btn-secondary {
+    @apply rounded-lg border border-portal-border bg-portal-card px-4 py-2.5 font-medium text-slate-200 transition hover:bg-portal-border/50 focus:outline-none focus:ring-2 focus:ring-portal-border focus:ring-offset-2 focus:ring-offset-portal-bg;
+  }
+  .input {
+    @apply w-full rounded-lg border border-portal-border bg-portal-card px-4 py-2.5 text-slate-100 placeholder-slate-500 focus:border-portal-accent focus:outline-none focus:ring-1 focus:ring-portal-accent;
+  }
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-slate-300;
+  }
+}
